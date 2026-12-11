@@ -50,7 +50,7 @@
     "@bfra.me/tsconfig": "0.13.2",
     "@types/node": "24.19.4",
     "@vitest/ui": "4.1.12",
-    "eslint-config-prettier": "10.1.9",
+    "eslint-config-prettier": "10.2.0",
     "eslint-plugin-prettier": "5.5.7",
     "jiti": "2.7.0",
     "lint-staged": "16.4.0",
