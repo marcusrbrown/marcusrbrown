@@ -30,6 +30,8 @@ overrides:
   # scope the override per-parent so each line gets its own patched floor.
   minimatch@3>brace-expansion: <6 # GHSA-3jxr-9vmj-r5cp (high)
   minimatch@10>brace-expansion: '>=5.0.7' # GHSA-3jxr-9vmj-r5cp (high)
+  cross-spawn: '>=7.1.1 <8' # GHSA-ghv9-86vm-4v8m (critical), GHSA-m6qr-m48x-3xhh, GHSA-w3gc-668g-rf8f (high)
+  markdown-it: '>=14.3.3 <15' # GHSA-gfr2-rv44-r23c, GHSA-r7fv-28h4-cvq7 (high)
 
 savePrefix: ''
 shamefullyHoist: true
