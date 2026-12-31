@@ -489,21 +489,6 @@
 </details>
 
 <details>
-<summary><strong>⚡ VS Code Extension Toolkit</strong></summary>
-
-[![README Card](https://github-readme-stats.vercel.app/api/pin/?username=marcusrbrown&repo=extend-vscode&theme=github_dark&hide_border=true)](https://github.com/marcusrbrown/extend-vscode)
-
-**What makes it special:**
-
-- 🛠️ **Extension development utilities** and boilerplate
-- 📦 **TypeScript-first** approach with modern tooling
-- 🎯 **Developer experience** focused design
-
-**Tech Stack:** TypeScript, VS Code API, Node.js
-
-</details>
-
-<details>
 <summary><strong>🐳 Container Infrastructure</strong></summary>
 
 [![README Card](https://github-readme-stats.vercel.app/api/pin/?username=marcusrbrown&repo=containers&theme=github_dark&hide_border=true)](https://github.com/marcusrbrown/containers)
