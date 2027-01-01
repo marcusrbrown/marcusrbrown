@@ -86,7 +86,7 @@ Premium tools and cloud services for better development experience
 
 </div>
 
-<small><em>Last updated: December 31, 2026</em></small>
+<small><em>Last updated: January 1, 2027</em></small>
 
 ### Supporters
 
