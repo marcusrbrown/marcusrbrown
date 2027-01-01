@@ -73,11 +73,11 @@ importers:
         specifier: 2.14.0
         version: 2.14.0
       tsx:
-        specifier: 4.23.16
-        version: 4.23.16
+        specifier: 4.23.18
+        version: 4.23.18
       vitest:
         specifier: 4.1.12
-        version: 4.1.12(@types/node@24.19.5)(@vitest/ui@4.1.12)(vite@7.3.8(@types/node@24.19.5)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1))
+        version: 4.1.12(@types/node@24.19.5)(@vitest/ui@4.1.12)(vite@7.3.8(@types/node@24.19.5)(jiti@2.7.0)(tsx@4.23.18)(yaml@2.9.1))
 
 packages:
 
@@ -2192,8 +2192,8 @@ packages:
     peerDependencies:
       typescript: '>=4.8.4'
 
-  tsx@4.23.16:
-    resolution: {integrity: sha512-AdAQF29QXfohymtFo7DAJVTfkiWrfPNVxlfs0vrS9Sly/FZfPBJRG308k51LNHY6lxPCdjIlxKwCGVY2kyqmKA==}
+  tsx@4.23.18:
+    resolution: {integrity: sha512-nnoZb/d0N0Ix36f3lezKPIpiT2LGhUkEHuxApoHhHr4O6qujuljcjdTKmkqPFUAUABUn5pT0BArUZVPMKDK5Wg==}
     engines: {node: '>=18.0.0'}
     hasBin: true
 
@@ -3073,13 +3073,13 @@ snapshots:
       chai: 6.3.0
       tinyrainbow: 3.2.0
 
-  '@vitest/mocker@4.1.12(vite@7.3.8(@types/node@24.19.5)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1))':
+  '@vitest/mocker@4.1.12(vite@7.3.8(@types/node@24.19.5)(jiti@2.7.0)(tsx@4.23.18)(yaml@2.9.1))':
     dependencies:
       '@vitest/spy': 4.1.12
       estree-walker: 3.0.3
       magic-string: 0.30.21
     optionalDependencies:
-      vite: 7.3.8(@types/node@24.19.5)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1)
+      vite: 7.3.8(@types/node@24.19.5)(jiti@2.7.0)(tsx@4.23.18)(yaml@2.9.1)
 
   '@vitest/pretty-format@4.1.12':
     dependencies:
@@ -3108,7 +3108,7 @@ snapshots:
       sirv: 3.0.2
       tinyglobby: 0.2.17
       tinyrainbow: 3.2.0
-      vitest: 4.1.12(@types/node@24.19.5)(@vitest/ui@4.1.12)(vite@7.3.8(@types/node@24.19.5)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1))
+      vitest: 4.1.12(@types/node@24.19.5)(@vitest/ui@4.1.12)(vite@7.3.8(@types/node@24.19.5)(jiti@2.7.0)(tsx@4.23.18)(yaml@2.9.1))
 
   '@vitest/utils@4.1.12':
     dependencies:
@@ -4659,7 +4659,7 @@ snapshots:
     dependencies:
       typescript: 6.0.3
 
-  tsx@4.23.16:
+  tsx@4.23.18:
     dependencies:
       esbuild: 0.28.2
     optionalDependencies:
@@ -4758,7 +4758,7 @@ snapshots:
 
   verkit@0.3.2: {}
 
-  vite@7.3.8(@types/node@24.19.5)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1):
+  vite@7.3.8(@types/node@24.19.5)(jiti@2.7.0)(tsx@4.23.18)(yaml@2.9.1):
     dependencies:
       esbuild: 0.28.2
       fdir: 6.5.0(picomatch@4.0.7)
@@ -4770,13 +4770,13 @@ snapshots:
       '@types/node': 24.19.5
       fsevents: 2.3.3
       jiti: 2.7.0
-      tsx: 4.23.16
+      tsx: 4.23.18
       yaml: 2.9.1
 
-  vitest@4.1.12(@types/node@24.19.5)(@vitest/ui@4.1.12)(vite@7.3.8(@types/node@24.19.5)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1)):
+  vitest@4.1.12(@types/node@24.19.5)(@vitest/ui@4.1.12)(vite@7.3.8(@types/node@24.19.5)(jiti@2.7.0)(tsx@4.23.18)(yaml@2.9.1)):
     dependencies:
       '@vitest/expect': 4.1.12
-      '@vitest/mocker': 4.1.12(vite@7.3.8(@types/node@24.19.5)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1))
+      '@vitest/mocker': 4.1.12(vite@7.3.8(@types/node@24.19.5)(jiti@2.7.0)(tsx@4.23.18)(yaml@2.9.1))
       '@vitest/pretty-format': 4.1.12
       '@vitest/runner': 4.1.12
       '@vitest/snapshot': 4.1.12
@@ -4793,7 +4793,7 @@ snapshots:
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
       tinyrainbow: 3.2.0
-      vite: 7.3.8(@types/node@24.19.5)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1)
+      vite: 7.3.8(@types/node@24.19.5)(jiti@2.7.0)(tsx@4.23.18)(yaml@2.9.1)
       why-is-node-running: 2.3.0
     optionalDependencies:
       '@types/node': 24.19.5
